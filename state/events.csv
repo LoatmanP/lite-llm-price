@@ -42,3 +42,4 @@ event_date,event_type,model_id,baseline_model_id,input_per_1m_usd,output_per_1m_
 2026-12-02,new_model,us.openai.gpt-6-cyber,us.openai.gpt-5.4,22,110,700,566.7,,,litellm
 2026-12-02,new_model,us.openai.gpt-daybreak-blue-6-luna,us.openai.gpt-5.4,0.11,0.55,-96,-96.7,,,litellm
 2026-12-02,new_model,us.openai.gpt-daybreak-blue-6-sol,us.openai.gpt-5.4,2.2,11,-20,-33.3,,,litellm
+2026-12-04,price_change,us.openai.gpt-5.6-sol,us.openai.gpt-5.4,5.5,33,100,100,4.4,22,litellm
