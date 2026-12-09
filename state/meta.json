@@ -1,9 +1,9 @@
 {
   "aws_check": {
-    "checked_at": "2026-12-08T19:24:44+00:00",
+    "checked_at": "2026-12-09T22:13:38+00:00",
     "conflicts": 0,
     "error": null,
-    "litellm_only": 21,
+    "litellm_only": 22,
     "mismatch": 0,
     "published": {
       "us-east-1 AmazonBedrock": "2026-12-04T18:40:17Z",
@@ -23,16 +23,16 @@
   },
   "aws_mismatches": {},
   "first_run_date": "2026-07-11",
-  "last_bedrock_entry_count": 997,
-  "last_run_at": "2026-12-08T19:24:44+00:00",
+  "last_bedrock_entry_count": 999,
+  "last_run_at": "2026-12-09T22:13:38+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-08T19:24:44+00:00",
-  "last_success_date": "2026-12-08",
+  "last_success_at": "2026-12-09T22:13:38+00:00",
+  "last_success_date": "2026-12-09",
   "last_summary": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "first_run": false,
-    "models": 70,
-    "new_model": 0,
+    "models": 71,
+    "new_model": 1,
     "price_change": 0,
     "removed": 0,
     "skipped_no_price": 2
@@ -40,14 +40,6 @@
   "missing_watchlist": [],
   "price_pending": [],
   "runs": [
-    {
-      "at": "2026-10-09T18:54:15+00:00",
-      "date": "2026-08-12",
-      "events": 0,
-      "models": 41,
-      "source": "backfill",
-      "status": "ok"
-    },
     {
       "at": "2026-10-09T18:54:16+00:00",
       "date": "2026-08-13",
@@ -997,6 +989,14 @@
       "date": "2026-12-08",
       "events": 0,
       "models": 70,
+      "source": "scheduled",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-09T22:13:38+00:00",
+      "date": "2026-12-09",
+      "events": 1,
+      "models": 71,
       "source": "scheduled",
       "status": "ok"
     }
