@@ -1,6 +1,6 @@
 {
   "aws_check": {
-    "checked_at": "2026-12-17T14:04:33+00:00",
+    "checked_at": "2026-12-18T13:43:22+00:00",
     "conflicts": 0,
     "error": null,
     "litellm_only": 31,
@@ -24,12 +24,12 @@
   "aws_mismatches": {},
   "first_run_date": "2026-07-11",
   "last_bedrock_entry_count": 999,
-  "last_run_at": "2026-12-17T14:04:33+00:00",
+  "last_run_at": "2026-12-18T13:43:22+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-17T14:04:33+00:00",
-  "last_success_date": "2026-12-17",
+  "last_success_at": "2026-12-18T13:43:22+00:00",
+  "last_success_date": "2026-12-18",
   "last_summary": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "first_run": false,
     "models": 72,
     "new_model": 0,
@@ -40,14 +40,6 @@
   "missing_watchlist": [],
   "price_pending": [],
   "runs": [
-    {
-      "at": "2026-10-09T18:54:18+00:00",
-      "date": "2026-08-21",
-      "events": 0,
-      "models": 42,
-      "source": "backfill",
-      "status": "ok"
-    },
     {
       "at": "2026-10-09T18:54:18+00:00",
       "date": "2026-08-22",
@@ -995,6 +987,14 @@
     {
       "at": "2026-12-17T14:04:33+00:00",
       "date": "2026-12-17",
+      "events": 0,
+      "models": 72,
+      "source": "scheduled",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-18T13:43:22+00:00",
+      "date": "2026-12-18",
       "events": 0,
       "models": 72,
       "source": "scheduled",
