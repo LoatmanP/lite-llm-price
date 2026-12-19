@@ -1,17 +1,17 @@
 {
   "aws_check": {
-    "checked_at": "2026-12-18T13:43:22+00:00",
+    "checked_at": "2026-12-19T13:01:15+00:00",
     "conflicts": 0,
     "error": null,
     "litellm_only": 31,
     "mismatch": 0,
     "published": {
       "us-east-1 AmazonBedrock": "2026-12-11T20:40:13Z",
-      "us-east-1 AmazonBedrockFoundationModels": "2026-12-16T18:36:10Z",
+      "us-east-1 AmazonBedrockFoundationModels": "2026-12-18T21:30:14Z",
       "us-east-2 AmazonBedrock": "2026-12-11T20:40:13Z",
-      "us-east-2 AmazonBedrockFoundationModels": "2026-12-16T18:36:10Z",
+      "us-east-2 AmazonBedrockFoundationModels": "2026-12-18T21:30:14Z",
       "us-west-2 AmazonBedrock": "2026-12-11T20:40:13Z",
-      "us-west-2 AmazonBedrockFoundationModels": "2026-12-16T18:36:10Z"
+      "us-west-2 AmazonBedrockFoundationModels": "2026-12-18T21:30:14Z"
     },
     "regions": [
       "us-east-1",
@@ -24,12 +24,12 @@
   "aws_mismatches": {},
   "first_run_date": "2026-07-11",
   "last_bedrock_entry_count": 999,
-  "last_run_at": "2026-12-18T13:43:22+00:00",
+  "last_run_at": "2026-12-19T13:01:15+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-18T13:43:22+00:00",
-  "last_success_date": "2026-12-18",
+  "last_success_at": "2026-12-19T13:01:15+00:00",
+  "last_success_date": "2026-12-19",
   "last_summary": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "first_run": false,
     "models": 72,
     "new_model": 0,
@@ -40,14 +40,6 @@
   "missing_watchlist": [],
   "price_pending": [],
   "runs": [
-    {
-      "at": "2026-10-09T18:54:18+00:00",
-      "date": "2026-08-22",
-      "events": 3,
-      "models": 45,
-      "source": "backfill",
-      "status": "ok"
-    },
     {
       "at": "2026-10-09T18:54:18+00:00",
       "date": "2026-08-23",
@@ -995,6 +987,14 @@
     {
       "at": "2026-12-18T13:43:22+00:00",
       "date": "2026-12-18",
+      "events": 0,
+      "models": 72,
+      "source": "scheduled",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-19T13:01:15+00:00",
+      "date": "2026-12-19",
       "events": 0,
       "models": 72,
       "source": "scheduled",
