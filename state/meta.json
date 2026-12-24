@@ -1,16 +1,16 @@
 {
   "aws_check": {
-    "checked_at": "2026-12-23T14:43:38+00:00",
+    "checked_at": "2026-12-24T14:43:41+00:00",
     "conflicts": 0,
     "error": null,
     "litellm_only": 34,
     "mismatch": 0,
     "published": {
-      "us-east-1 AmazonBedrock": "2026-12-22T07:04:00Z",
+      "us-east-1 AmazonBedrock": "2026-12-23T18:29:58Z",
       "us-east-1 AmazonBedrockFoundationModels": "2026-12-22T18:22:39Z",
-      "us-east-2 AmazonBedrock": "2026-12-22T07:04:00Z",
+      "us-east-2 AmazonBedrock": "2026-12-23T18:29:58Z",
       "us-east-2 AmazonBedrockFoundationModels": "2026-12-22T18:22:39Z",
-      "us-west-2 AmazonBedrock": "2026-12-22T07:04:00Z",
+      "us-west-2 AmazonBedrock": "2026-12-23T18:29:58Z",
       "us-west-2 AmazonBedrockFoundationModels": "2026-12-22T18:22:39Z"
     },
     "regions": [
@@ -24,12 +24,12 @@
   "aws_mismatches": {},
   "first_run_date": "2026-07-11",
   "last_bedrock_entry_count": 1016,
-  "last_run_at": "2026-12-23T14:43:38+00:00",
+  "last_run_at": "2026-12-24T14:43:41+00:00",
   "last_status": "ok",
-  "last_success_at": "2026-12-23T14:43:38+00:00",
-  "last_success_date": "2026-12-23",
+  "last_success_at": "2026-12-24T14:43:41+00:00",
+  "last_success_date": "2026-12-24",
   "last_summary": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "first_run": false,
     "models": 75,
     "new_model": 0,
@@ -40,14 +40,6 @@
   "missing_watchlist": [],
   "price_pending": [],
   "runs": [
-    {
-      "at": "2026-10-09T18:54:19+00:00",
-      "date": "2026-08-27",
-      "events": 1,
-      "models": 45,
-      "source": "backfill",
-      "status": "ok"
-    },
     {
       "at": "2026-10-09T18:54:20+00:00",
       "date": "2026-08-28",
@@ -995,6 +987,14 @@
     {
       "at": "2026-12-23T14:43:38+00:00",
       "date": "2026-12-23",
+      "events": 0,
+      "models": 75,
+      "source": "scheduled",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-24T14:43:41+00:00",
+      "date": "2026-12-24",
       "events": 0,
       "models": 75,
       "source": "scheduled",
